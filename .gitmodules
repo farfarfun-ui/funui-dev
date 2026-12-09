@@ -1,0 +1,9 @@
+[submodule "apps/utils"]
+	path = apps/utils
+	url = git@github.com:farfarfun-ui/utils.git
+[submodule "apps/storage"]
+	path = apps/storage
+	url = git@github.com:farfarfun-ui/storage.git
+[submodule "apps/table"]
+	path = apps/table
+	url = git@github.com:farfarfun-ui/table.git
