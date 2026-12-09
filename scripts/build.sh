@@ -17,13 +17,25 @@ done
 
 step() { printf '\n== %s ==\n' "$*"; }
 
+# Read build-order dynamically from scripts/funbuild.toml so adding a new package requires updating one place only.
+read_build_order() {
+  node -e '
+    const fs = require("node:fs");
+    const toml = fs.readFileSync("scripts/funbuild.toml", "utf8");
+    const m = toml.match(/build-order\s*=\s*\[([^\]]+)\]/);
+    if (!m) process.exit(1);
+    for (const [, name] of m[1].matchAll(/"([^"]+)"/g)) console.log(name);
+  '
+}
+
 run_checks() {
   step "standard check"
   node scripts/check-standard.mjs
-  for app in funui-utils funui-storage funui-table funui-dialog funui-directives funui-icon funui-crud funui-components; do
+  while IFS= read -r app; do
+    [[ -z "${app}" ]] && continue
     step "${app}: build + typecheck + test"
     (cd "apps/${app}" && pnpm run build && pnpm run typecheck && pnpm run test)
-  done
+  done < <(read_build_order)
 }
 
 if [[ "${skip_checks}" -eq 0 ]]; then

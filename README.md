@@ -46,6 +46,9 @@ git clone --recurse-submodules git@github.com:farfarfun-ui/funui-dev.git
 # 仅跑规范门禁与全量 8 包 build / typecheck / test
 bash scripts/build.sh --check-only
 
+# 一键创建符合组织标准的新子包骨架（--type=vue 或 --type=ts）
+node scripts/create-package.mjs <short-name> --type=vue
+
 # 全部检查通过后通过 funbuild 统一发版
 bash scripts/build.sh
 ```
