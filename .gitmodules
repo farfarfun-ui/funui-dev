@@ -1,9 +1,9 @@
-[submodule "apps/utils"]
-	path = apps/utils
-	url = git@github.com:farfarfun-ui/utils.git
-[submodule "apps/storage"]
-	path = apps/storage
-	url = git@github.com:farfarfun-ui/storage.git
-[submodule "apps/table"]
-	path = apps/table
-	url = git@github.com:farfarfun-ui/table.git
+[submodule "apps/funui-utils"]
+	path = apps/funui-utils
+	url = git@github.com:farfarfun-ui/funui-utils.git
+[submodule "apps/funui-storage"]
+	path = apps/funui-storage
+	url = git@github.com:farfarfun-ui/funui-storage.git
+[submodule "apps/funui-table"]
+	path = apps/funui-table
+	url = git@github.com:farfarfun-ui/funui-table.git

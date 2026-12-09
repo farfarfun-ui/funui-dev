@@ -18,7 +18,7 @@ done
 step() { printf '\n== %s ==\n' "$*"; }
 
 run_checks() {
-  for app in utils storage table; do
+  for app in funui-utils funui-storage funui-table; do
     step "${app}: build + typecheck + test"
     (cd "apps/${app}" && pnpm run build && pnpm run typecheck && pnpm run test)
   done
