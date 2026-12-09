@@ -1,2 +1,2 @@
 version = "0.1.2"
-build-order = ["funui-utils", "funui-storage", "funui-table"]
+build-order = ["funui-utils", "funui-storage", "funui-table", "funui-dialog"]

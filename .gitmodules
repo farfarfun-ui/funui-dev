@@ -7,3 +7,6 @@
 [submodule "apps/funui-table"]
 	path = apps/funui-table
 	url = git@github.com:farfarfun-ui/funui-table.git
+[submodule "apps/funui-dialog"]
+	path = apps/funui-dialog
+	url = git@github.com:farfarfun-ui/funui-dialog.git

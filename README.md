@@ -9,6 +9,7 @@
 | `apps/funui-utils` | `farfarfun-ui/funui-utils` | `@farfarfun-ui/utils` | 通用工具与 Vue 3 Composables（MIT 承接 `@pureadmin/utils@2.6.4`） |
 | `apps/funui-storage` | `farfarfun-ui/funui-storage` | `@farfarfun-ui/storage` | Vue 3 响应式本地存储（MIT 承接 `responsive-storage@2.2.0`） |
 | `apps/funui-table` | `farfarfun-ui/funui-table` | `@farfarfun-ui/table` | 配置式 Element Plus 表格（MIT 承接 `@pureadmin/table@3.3.0`） |
+| `apps/funui-dialog` | `farfarfun-ui/funui-dialog` | `@farfarfun-ui/dialog` | 命令式弹窗与抽屉（`ReDialog` / `ReDrawer` + `addDialog` / `addDrawer`） |
 
 ## 常用命令
 
