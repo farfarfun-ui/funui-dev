@@ -10,3 +10,7 @@
 [submodule "apps/funui-dialog"]
 	path = apps/funui-dialog
 	url = git@github.com:farfarfun-ui/funui-dialog.git
+[submodule ".agents"]
+	path = .agents
+	url = git@github.com:farfarfun-ui/funui-agents.git
+	branch = main
