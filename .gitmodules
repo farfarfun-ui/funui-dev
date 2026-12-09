@@ -26,3 +26,7 @@
 	path = apps/funui-crud
 	url = git@github.com:farfarfun-ui/funui-crud.git
 	branch = main
+[submodule "apps/funui-components"]
+	path = apps/funui-components
+	url = git@github.com:farfarfun-ui/funui-components.git
+	branch = main

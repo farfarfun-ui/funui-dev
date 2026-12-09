@@ -13,6 +13,7 @@ Development happens from this root (`funui-dev`), which orchestrates `farfarfun-
 - `apps/funui-directives/`: `@farfarfun-ui/directives` (`vite` + `vue-tsc`, Vue 3 directives).
 - `apps/funui-icon/`: `@farfarfun-ui/icon` (`vite` + `vue-tsc`, Iconify / FontIcon renderers & `IconSelect`).
 - `apps/funui-crud/`: `@farfarfun-ui/crud` (`vite` + `vue-tsc`, CRUD UI primitives & helpers).
+- `apps/funui-components/`: `@farfarfun-ui/components` (`vite` + `vue-tsc`, reusable UI components).
 - `.agents/`: `farfarfun-ui/funui-agents` submodule containing reference docs and repo skills.
 
 ## Start Here
