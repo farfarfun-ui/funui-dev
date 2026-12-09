@@ -1,4 +1,28 @@
-node_modules/
+# Logs & runtime
 logs/
 *.log
+*.log.gz
+.run/
+
+# Node / pnpm
+node_modules/
+.pnpm-store/
+dist/
+coverage/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# IDE / OS / AI tools
 .DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+.claude/
+*.sw?
