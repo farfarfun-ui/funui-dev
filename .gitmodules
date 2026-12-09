@@ -14,3 +14,15 @@
 	path = .agents
 	url = git@github.com:farfarfun-ui/funui-agents.git
 	branch = main
+[submodule "apps/funui-directives"]
+	path = apps/funui-directives
+	url = git@github.com:farfarfun-ui/funui-directives.git
+	branch = main
+[submodule "apps/funui-icon"]
+	path = apps/funui-icon
+	url = git@github.com:farfarfun-ui/funui-icon.git
+	branch = main
+[submodule "apps/funui-crud"]
+	path = apps/funui-crud
+	url = git@github.com:farfarfun-ui/funui-crud.git
+	branch = main

@@ -8,8 +8,11 @@ Development happens from this root (`funui-dev`), which orchestrates `farfarfun-
 
 - `apps/funui-utils/`: `@farfarfun-ui/utils` (`tsup`, TypeScript utilities & Vue 3 composables).
 - `apps/funui-storage/`: `@farfarfun-ui/storage` (`tsup`, reactive Vue 3 storage plugin).
-- `apps/funui-table/`: `@farfarfun-ui/table` (`vite` + `vue-tsc`, Element Plus `PureTable`).
+- `apps/funui-table/`: `@farfarfun-ui/table` (`vite` + `vue-tsc`, Element Plus `PureTable` & `PureTableBar`).
 - `apps/funui-dialog/`: `@farfarfun-ui/dialog` (`vite` + `vue-tsc`, imperative `ReDialog` / `ReDrawer`).
+- `apps/funui-directives/`: `@farfarfun-ui/directives` (`vite` + `vue-tsc`, Vue 3 directives).
+- `apps/funui-icon/`: `@farfarfun-ui/icon` (`vite` + `vue-tsc`, Iconify / FontIcon renderers & `IconSelect`).
+- `apps/funui-crud/`: `@farfarfun-ui/crud` (`vite` + `vue-tsc`, CRUD UI primitives & helpers).
 - `.agents/`: `farfarfun-ui/funui-agents` submodule containing reference docs and repo skills.
 
 ## Start Here

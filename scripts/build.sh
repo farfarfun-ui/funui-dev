@@ -20,7 +20,7 @@ step() { printf '\n== %s ==\n' "$*"; }
 run_checks() {
   step "standard check"
   node scripts/check-standard.mjs
-  for app in funui-utils funui-storage funui-table funui-dialog; do
+  for app in funui-utils funui-storage funui-table funui-dialog funui-directives funui-icon funui-crud; do
     step "${app}: build + typecheck + test"
     (cd "apps/${app}" && pnpm run build && pnpm run typecheck && pnpm run test)
   done
